@@ -33,6 +33,7 @@ vim.pack.add({
 	{ src = gh("neovim/nvim-lspconfig") },
 	{ src = gh("mason-org/mason.nvim") },
 	{ src = gh("WhoIsSethDaniel/mason-tool-installer.nvim") },
+	{ src = gh("AlexandrosAlexiou/kotlin.nvim") },
 })
 
 require("tom.plugins.ui")

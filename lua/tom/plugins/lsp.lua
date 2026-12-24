@@ -16,6 +16,7 @@ require("mason-tool-installer").setup({
 		"vtsls",
 		"rust-analyzer",
 		"tinymist",
+		"kotlin-lsp",
 	},
 	auto_update = false,
 	run_on_start = true,
@@ -33,6 +34,8 @@ local capabilities = {
 vim.lsp.config("*", {
 	capabilities = require("blink.cmp").get_lsp_capabilities(capabilities),
 })
+
+require("kotlin").setup({})
 
 vim.lsp.enable({
 	"eslint",
