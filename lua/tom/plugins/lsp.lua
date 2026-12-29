@@ -47,4 +47,5 @@ vim.lsp.enable({
 	"glsl_analyzer",
 	"rust_analyzer",
 	"tinymist",
+	"clangd",
 })

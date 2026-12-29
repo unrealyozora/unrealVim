@@ -34,6 +34,7 @@ vim.pack.add({
 	{ src = gh("mason-org/mason.nvim") },
 	{ src = gh("WhoIsSethDaniel/mason-tool-installer.nvim") },
 	{ src = gh("AlexandrosAlexiou/kotlin.nvim") },
+	{ src = gh("mfussenegger/nvim-dap") },
 })
 
 require("tom.plugins.ui")
