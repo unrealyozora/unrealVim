@@ -2,7 +2,9 @@ gh = function(x)
 	return "https://github.com/" .. x
 end
 
-vim.pack.add({
+local is_nixos = vim.fn.filereadable("/etc/NIXOS") == 1
+
+local plugins = {
 	-- UI
 	{ src = gh("catppuccin/nvim") },
 	{ src = gh("nvim-mini/mini.icons") },
@@ -35,7 +37,15 @@ vim.pack.add({
 	{ src = gh("WhoIsSethDaniel/mason-tool-installer.nvim") },
 	{ src = gh("AlexandrosAlexiou/kotlin.nvim") },
 	{ src = gh("mfussenegger/nvim-dap") },
-})
+}
+
+if not is_nixos then
+	table.insert(plugins, { src = gh("mason-org/mason.nvim") })
+	table.insert(plugins, { src = gh("WhoIsSethDaniel/mason-tool-installer.nvim") })
+end
+
+vim.pack.add(plugins)
+
 
 require("tom.plugins.ui")
 require("tom.plugins.neotree")

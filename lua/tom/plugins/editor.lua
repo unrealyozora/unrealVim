@@ -86,6 +86,7 @@ require("conform").setup({
 		lua = { "stylua" },
 		sh = { "shfmt" },
 		fish = { "fish_indent" },
+		nix = { "nixfmt" },
 	},
 	formatters = {
 		oxfmt = {
